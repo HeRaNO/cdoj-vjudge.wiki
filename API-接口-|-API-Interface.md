@@ -183,8 +183,8 @@ type Result struct {
   - 若提交状态为 `Wrong` 或者 `Runtime Error`，则时间为该测试点所用时的纳秒（ns）数
   - 其他状态此字段为 `0`
 - `mem_used`：
-  - 若提交状态为 `Accepted`，则空间为占空间最高测试点所占空间的字节（B）数
-  - 若提交状态为 `Wrong` 或者 `Runtime Error`，则空间为该测试点所占空间的字节（B）数
+  - 若提交状态为 `Accepted`，则空间为占空间最高测试点所占空间的千字节（KiB）数
+  - 若提交状态为 `Wrong` 或者 `Runtime Error`，则空间为该测试点所占空间的千字节（KiB）数
   - 其他状态此字段为 `0`
 
 实际上，`data` 中存储的是这个结构序列化后的字符串。
