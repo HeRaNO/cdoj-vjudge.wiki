@@ -3,6 +3,16 @@
 具体格式需参照 API 内定义。  
 The specific formats need to refer to the definition in the API Part.
 
+请求所有接口，都需要用 HTTP Basic Auth 格式进行身份验证。具体来说，需要在 HTTP 请求头中加入  
+Requests to all interfaces require authentication in HTTP Basic Auth format. Specifically, the HTTP request header needs to include
+
+```plain
+Authorization: Basic <token>
+```
+
+其中，`<token>` 是 `<username>:<password>` 格式字符串的 Base64 编码后的值。  
+where `<token>` is the Base64-encoded value of the `<username>:<password>` format string.
+
 ## 响应 | Response
 
 ``` go
